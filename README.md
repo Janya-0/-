@@ -9,3 +9,8 @@
   <br>
 я ♡ ники
 </p>
+<p align="center">
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/c7c51935-a417-4b5d-a330-de5e8a42f23b" />
+  <br>
+я ♡ япаля
+</p>
