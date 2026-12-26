@@ -14,3 +14,8 @@
   <br>
 я ♡ япаля
 </p>
+<p align="center">
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/04274f27-38b4-4ee0-9283-ace777bbc0de" />
+  <br>
+я ♡ греча
+</p>
