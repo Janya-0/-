@@ -5,7 +5,7 @@
 я ♡ ксофикс ♡ герда
 </p>
 <p align="center">
- <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/14ad715c-1b14-413e-aa4f-9b9c8f620790" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/fdf53bc3-abf8-4f75-ae76-e9e9d748a990" />
   <br>
 я ♡ ники
 </p>
